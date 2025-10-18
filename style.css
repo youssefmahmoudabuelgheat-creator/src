@@ -1,0 +1,24 @@
+body{
+    background-color: black;
+}
+h1{
+    text-transform: uppercase;
+    font-size: 3rem
+}
+
+
+.poster{
+    text-align: center;
+    color: white;
+    font-family: "librebaskerville-italic", serif;
+    width: 50%;
+    margin:25%;
+    margin-top: 100px;
+
+}
+
+.motivvation{
+    width: 100%;
+    border-radius: 5px, solid,white;
+
+}
